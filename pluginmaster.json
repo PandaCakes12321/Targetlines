@@ -57,11 +57,11 @@
     "LastUpdate": "1757116800"
   },
   {
-    "Author": "Amletick (English translation: Teffers)",
+    "Author": "ENG translation by Teffers",
     "Name": "Emote Mirror (EN)",
     "InternalName": "EmoteMirrorEN",
-    "AssemblyVersion": "0.5.0.0",
-    "Description": "English translation of Amletick's Emote Mirror. When a (Lightless-synced) player uses an emote on you, Emote Mirror copies their modded animation, VFX and sounds onto you as a temporary Penumbra mod and replies with the same emote. Friend-only / party-only filters, whitelist and blacklist by nickname. Requires Penumbra.",
+    "AssemblyVersion": "0.5.0.1",
+    "Description": "When a (Lightless-synced) player uses an emote on you, Emote Mirror copies their modded animation, VFX and sounds onto you as a temporary Penumbra mod and replies with the same emote. Friend-only / party-only filters, whitelist and blacklist by nickname. Requires Penumbra.",
     "Punchline": "Copies the dance/emote mod of whoever emotes at you.",
     "RepoUrl": "https://github.com/PandaCakes12321/EmoteMirror",
     "ApplicableVersion": "any",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.5.0.1/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1796774400"
+    "LastUpdate": "1796817600"
   }
 ]
