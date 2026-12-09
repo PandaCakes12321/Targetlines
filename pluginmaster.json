@@ -60,7 +60,7 @@
     "Author": "ENG translation by Teffers",
     "Name": "Emote Mirror (EN)",
     "InternalName": "EmoteMirrorEN",
-    "AssemblyVersion": "0.8.1.0",
+    "AssemblyVersion": "0.9.0.0",
     "Description": "When someone uses an emote on you, Emote Mirror targets them and replies with the same emote using your own animations and mods. Emote allowlist (pet, dote, hug... by default), synced-only gate (Loporrit / Lightless / Mare forks), friend-only / party-only filters, whitelist and blacklist. Optional: copy their modded animation, VFX and sounds onto you through Penumbra.",
     "Punchline": "Emotes back at whoever emotes at you.",
     "RepoUrl": "https://github.com/PandaCakes12321/EmoteMirror",
@@ -70,10 +70,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.8.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.8.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.8.1.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.0.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1796840400"
+    "LastUpdate": "1796844000"
   }
 ]
