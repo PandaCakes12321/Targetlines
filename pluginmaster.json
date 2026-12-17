@@ -8,7 +8,10 @@
     "Punchline": "Customizable target lines",
     "RepoUrl": "https://github.com/PandaCakes12321/Targetlines",
     "ApplicableVersion": "any",
-    "CategoryTags": ["combat", "utility"],
+    "CategoryTags": [
+      "combat",
+      "utility"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -27,7 +30,10 @@
     "Punchline": "Shows areas of aggression around monsters",
     "RepoUrl": "https://github.com/PandaCakes12321/SneakOnBy",
     "ApplicableVersion": "any",
-    "CategoryTags": ["utility", "deep-dungeon"],
+    "CategoryTags": [
+      "utility",
+      "deep-dungeon"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": true,
     "IsTestingExclusive": false,
@@ -46,7 +52,9 @@
     "Punchline": "Ping display plugin by Teffers.",
     "RepoUrl": "https://github.com/PandaCakes12321/PingPlugin",
     "ApplicableVersion": "any",
-    "CategoryTags": ["utility"],
+    "CategoryTags": [
+      "utility"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -65,8 +73,14 @@
     "Punchline": "Emotes back at whoever emotes at you.",
     "RepoUrl": "https://github.com/PandaCakes12321/EmoteMirror",
     "ApplicableVersion": "any",
-    "CategoryTags": ["social", "utility"],
-    "Tags": ["emote", "penumbra"],
+    "CategoryTags": [
+      "social",
+      "utility"
+    ],
+    "Tags": [
+      "emote",
+      "penumbra"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -86,8 +100,16 @@
     "Punchline": "Bartender-style free-floating bars for skills, macros and more.",
     "RepoUrl": "https://github.com/PandaCakes12321/MacroBar",
     "ApplicableVersion": "any",
-    "CategoryTags": ["ui"],
-    "Tags": ["macro", "hotbar", "ui", "bars", "actions"],
+    "CategoryTags": [
+      "ui"
+    ],
+    "Tags": [
+      "macro",
+      "hotbar",
+      "ui",
+      "bars",
+      "actions"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": true,
@@ -107,8 +129,15 @@
     "Punchline": "Brio GPose suite with mod animations, sync-locked gear edits and full MCDF snapshots.",
     "RepoUrl": "https://github.com/PandaCakes12321/Brio",
     "ApplicableVersion": "any",
-    "CategoryTags": ["utility"],
-    "Tags": ["gpose", "brio", "posing", "animation"],
+    "CategoryTags": [
+      "utility"
+    ],
+    "Tags": [
+      "gpose",
+      "brio",
+      "posing",
+      "animation"
+    ],
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -118,5 +147,30 @@
     "DownloadLinkTesting": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.121/latest.zip",
     "DownloadCount": 0,
     "LastUpdate": "1797471985"
+  },
+  {
+    "Author": "The PlayerSync Team (fork by Teffers)",
+    "Name": "PlayerSync",
+    "InternalName": "MareSempiterne",
+    "AssemblyVersion": "1.15.6.71",
+    "Description": "PlayerSync fork that hands its skeleton mapping fix and animation bind guard to Lightless Sync while Lightless is loaded, so both can run together. Uses the same settings folder as official PlayerSync.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/PandaCakes12321/PlayerSync",
+    "Tags": [
+      "customization"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "CanUnloadAsync": false,
+    "IconUrl": "https://maresempiterne.io/download/plugin/icon.png",
+    "Punchline": "Let others see you as you see yourself.",
+    "AcceptsFeedback": true,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/PlayerSync/releases/download/v1.15.6.71/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/PlayerSync/releases/download/v1.15.6.71/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/PlayerSync/releases/download/v1.15.6.71/latest.zip",
+    "LastUpdate": 1797484375
   }
 ]
