@@ -102,7 +102,7 @@
     "Author": "Minmoose, Asgard and Contributors (fork by Teffers)",
     "Name": "Brio",
     "InternalName": "Brio",
-    "AssemblyVersion": "0.8.0.120",
+    "AssemblyVersion": "0.8.0.121",
     "Description": "Fork of Brio, the GPose suite for posing, actors, lights and animation.\n\nFork additions:\n- Mod Animations: play animations from your enabled Penumbra mods on any actor, including players synced through Mare, Loporrit or Mare Sempiterne.\n- Gear edits now stick on sync-locked actors.\n- Full MCDF snapshots: keeps animations, sounds and VFX and works on sync-locked actors.\n\nUninstall the official Brio before installing this one.",
     "Punchline": "Brio GPose suite with mod animations, sync-locked gear edits and full MCDF snapshots.",
     "RepoUrl": "https://github.com/PandaCakes12321/Brio",
@@ -113,10 +113,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "IconUrl": "https://raw.githubusercontent.com/PandaCakes12321/Brio/main/Resources/Images/BrioIcon.png",
-    "DownloadLinkInstall": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.120/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.120/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.120/latest.zip",
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.121/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.121/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/Brio/releases/download/v0.8.0.121/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797471463"
+    "LastUpdate": "1797471985"
   }
 ]
