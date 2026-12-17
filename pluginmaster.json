@@ -172,5 +172,30 @@
     "DownloadLinkTesting": "https://github.com/PandaCakes12321/PlayerSync/releases/download/v1.15.6.71/latest.zip",
     "DownloadLinkUpdate": "https://github.com/PandaCakes12321/PlayerSync/releases/download/v1.15.6.71/latest.zip",
     "LastUpdate": 1797484375
+  },
+  {
+    "Author": "Lightless Team (fork by Teffers)",
+    "Name": "Lightless Sync",
+    "InternalName": "LightlessSync",
+    "AssemblyVersion": "3.3.3.1",
+    "Description": "Lightless Sync fork that stops retrying and redrawing people whose Glamourer state another sync plugin already owns (the flashing). Uses the same settings folder as official Lightless. AGPL-3.0, source: https://github.com/PandaCakes12321/LightlessSync-Fork",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/PandaCakes12321/LightlessSync-Fork",
+    "Tags": [
+      "customization"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "CanUnloadAsync": false,
+    "IconUrl": "https://git.lightless-sync.org/Lightless-Sync/LightlessSync/raw/branch/main/LightlessSync/icon.png",
+    "Punchline": "Let others see you as you see yourself.",
+    "AcceptsFeedback": true,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/LightlessSync-Fork/releases/download/v3.3.3.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/LightlessSync-Fork/releases/download/v3.3.3.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/LightlessSync-Fork/releases/download/v3.3.3.1/latest.zip",
+    "LastUpdate": 1797512847
   }
 ]
