@@ -175,10 +175,10 @@
         "CanUnloadAsync": false,
         "AcceptsFeedback": true,
         "DownloadLinkInstall": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1700.1/latest.zip",
-        "DownloadLinkTesting": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1700.7/latest.zip",
+        "DownloadLinkTesting": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1746.2/latest.zip",
         "DownloadLinkUpdate": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1700.1/latest.zip",
-        "LastUpdate": "1797903151",
-        "TestingAssemblyVersion": "0.1.1700.7",
+        "LastUpdate": "1797932865",
+        "TestingAssemblyVersion": "0.1.1746.2",
         "TestingDalamudApiLevel": 15
     },
     {
