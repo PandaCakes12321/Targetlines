@@ -70,5 +70,26 @@
         "DownloadLinkTesting": "https://github.com/PandaCakes12321/LightlessSync-Fork/releases/download/v3.3.3.2/latest.zip",
         "DownloadLinkUpdate": "https://github.com/PandaCakes12321/LightlessSync-Fork/releases/download/v3.3.3.4/latest.zip",
         "LastUpdate": 1798132874
+    },
+    {
+        "Author": "Teffers",
+        "Name": "Teffer Ping",
+        "InternalName": "TefferPing",
+        "AssemblyVersion": "2.11.4.0",
+        "Description": "Ping display plugin by Teffers.",
+        "Punchline": "Ping display plugin by Teffers.",
+        "RepoUrl": "https://github.com/PandaCakes12321/PingPlugin",
+        "ApplicableVersion": "any",
+        "CategoryTags": [
+            "utility"
+        ],
+        "DalamudApiLevel": 15,
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "DownloadLinkInstall": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
+        "DownloadLinkTesting": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
+        "DownloadCount": 0,
+        "LastUpdate": "1757116800"
     }
 ]
