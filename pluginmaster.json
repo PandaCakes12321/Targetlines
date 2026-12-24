@@ -22,83 +22,6 @@
         "LastUpdate": "1797311437"
     },
     {
-        "Author": "Teffers",
-        "Name": "Teffer Ping",
-        "InternalName": "TefferPing",
-        "AssemblyVersion": "2.11.4.0",
-        "Description": "Ping display plugin by Teffers.",
-        "Punchline": "Ping display plugin by Teffers.",
-        "RepoUrl": "https://github.com/PandaCakes12321/PingPlugin",
-        "ApplicableVersion": "any",
-        "CategoryTags": [
-            "utility"
-        ],
-        "DalamudApiLevel": 15,
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
-        "DownloadLinkTesting": "https://github.com/PandaCakes12321/PingPlugin/releases/download/v2.11.4.0/latest.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "1757116800"
-    },
-    {
-        "Author": "ENG translation by Teffers",
-        "Name": "Emote Mirror (EN)",
-        "InternalName": "EmoteMirrorEN",
-        "AssemblyVersion": "0.9.3.0",
-        "Description": "When someone uses an emote on you, Emote Mirror targets them and replies with the same emote using your own animations and mods. Emote allowlist (pet, dote, hug... by default), synced-only gate (Loporrit / Lightless / Mare forks), friend-only / party-only filters, whitelist and blacklist. Optional: copy their modded animation, VFX and sounds onto you through Penumbra.",
-        "Punchline": "Emotes back at whoever emotes at you.",
-        "RepoUrl": "https://github.com/PandaCakes12321/EmoteMirror",
-        "ApplicableVersion": "any",
-        "CategoryTags": [
-            "social",
-            "utility"
-        ],
-        "Tags": [
-            "emote",
-            "penumbra"
-        ],
-        "DalamudApiLevel": 15,
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.3.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.3.0/latest.zip",
-        "DownloadLinkTesting": "https://github.com/PandaCakes12321/EmoteMirror/releases/download/v0.9.3.0/latest.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "1796938400"
-    },
-    {
-        "Author": "Teffers",
-        "Name": "MacroBar",
-        "InternalName": "MacroBar",
-        "AssemblyVersion": "0.1.7.0",
-        "TestingAssemblyVersion": "0.1.7.0",
-        "Description": "Bartender-style action bars. Drag skills, macros, items, emotes or anything else a hotbar can hold straight from the game's Actions & Traits window, Macro window, inventory or existing hotbars onto any slot (or use the built-in macro picker). Slots show the game's own icons, cooldowns, charges, range and usable state, and click just like a hotbar slot. Rearrange by dragging between slots, drag off a bar to clear. Each bar has its own rows, columns, button size, padding, opacity and lock settings, plus a padlock to lock its buttons. Your real hotbars are never changed.\n\nCommands: /macrobar (settings), /macrobar lock, /macrobar toggle. Middle-click anywhere hides/shows all bars (optional). Bars can stay visible in Group Pose.",
-        "Punchline": "Bartender-style free-floating bars for skills, macros and more.",
-        "RepoUrl": "https://github.com/PandaCakes12321/MacroBar",
-        "ApplicableVersion": "any",
-        "CategoryTags": [
-            "ui"
-        ],
-        "Tags": [
-            "macro",
-            "hotbar",
-            "ui",
-            "bars",
-            "actions"
-        ],
-        "DalamudApiLevel": 15,
-        "IsHide": false,
-        "IsTestingExclusive": true,
-        "TestingDalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://github.com/PandaCakes12321/MacroBar/releases/download/v0.1.7.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/PandaCakes12321/MacroBar/releases/download/v0.1.7.0/latest.zip",
-        "DownloadLinkTesting": "https://github.com/PandaCakes12321/MacroBar/releases/download/v0.1.7.0/latest.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "1797310666"
-    },
-    {
         "Author": "The PlayerSync Team (fork by Teffers)",
         "Name": "PlayerSync",
         "InternalName": "MareSempiterne",
@@ -180,40 +103,5 @@
         "LastUpdate": "1798124854",
         "TestingAssemblyVersion": "0.1.1885.8",
         "TestingDalamudApiLevel": 15
-    },
-    {
-        "Author": "Teffers",
-        "Name": "LivelyEyes",
-        "InternalName": "LivelyEyes",
-        "AssemblyVersion": "0.3.6.0",
-        "TestingAssemblyVersion": "0.3.6.1",
-        "Description": "Your character's eyes stop staring straight ahead. They make the small movements real eyes do, now and then glance around, and follow people who walk past you for a few seconds before looking elsewhere, with the head and neck turning a little too. With someone targeted you look at them; someone who targets you gets a look back. Moving people catch your eye first; minions can too.\n\nThree styles (Subtle, Natural, Lively), four slots for your own setups, and everything else under Advanced. Off in Group Pose, duties and combat unless you turn it on there.\n\nOptional: with Slappy & Grabby's testing build, your pairs see your eyes and head move too.\n\nCommand: /livelyeyes (settings), /livelyeyes on | off | toggle.",
-        "Punchline": "Natural little eye movements, eyes that follow people walking past, and a head that turns a little with them.",
-        "RepoUrl": "https://github.com/PandaCakes12321/LivelyEyes",
-        "ApplicableVersion": "any",
-        "CategoryTags": [
-            "other"
-        ],
-        "Tags": [
-            "eyes",
-            "gaze",
-            "head",
-            "animation",
-            "immersion",
-            "face"
-        ],
-        "DalamudApiLevel": 15,
-        "TestingDalamudApiLevel": 15,
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://github.com/PandaCakes12321/LivelyEyes/releases/download/v0.3.6.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/PandaCakes12321/LivelyEyes/releases/download/v0.3.6.0/latest.zip",
-        "DownloadLinkTesting": "https://github.com/PandaCakes12321/LivelyEyes/releases/download/v0.3.6.1/latest.zip",
-        "LoadRequiredState": 0,
-        "LoadSync": false,
-        "LoadPriority": 0,
-        "CanUnloadAsync": false,
-        "AcceptsFeedback": true,
-        "LastUpdate": "1798082688"
     }
 ]
